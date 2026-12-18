@@ -115,7 +115,7 @@ class DropboxGuzzleHttpClient implements DropboxHttpClientInterface
 
 		try
 		{
-			$results = \GuzzleHttp\Promise\unwrap($requestArray);
+			$results = \GuzzleHttp\Promise\Utils::unwrap($requestArray);
 
 			foreach ($results as $id=>$rawResponse)
 			{
